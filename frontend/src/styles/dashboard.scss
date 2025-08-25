@@ -1,0 +1,91 @@
+/* src/styles/dashboard.scss */
+.dashboard-container {
+    .card {
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+        .card-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+
+        .card-text {
+            font-size: 1.25rem;
+        }
+
+        &.bg-primary {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+        }
+
+        &.bg-secondary {
+            background: linear-gradient(135deg, #6c757d, #343a40);
+        }
+    }
+
+    .recent-expenses-list {
+        max-height: 200px;
+        overflow-y: auto;
+        padding: 10px;
+
+        .list-group-item {
+            font-size: 1rem;
+            padding: 0.5rem;
+            border: none;
+
+            &:not(:last-child) {
+                border-bottom: 1px solid #e9ecef;
+            }
+        }
+    }
+
+    h1, h2 {
+        font-weight: bold;
+        color: #343a40;
+    }
+
+    .add-expense-form {
+        margin-top: 2rem;
+        padding: 20px;
+        border-radius: 8px;
+        background-color: #f8f9fa;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+        h2 {
+            margin-bottom: 1rem;
+        }
+    }
+
+    .upload-receipt {
+        margin-top: 2rem;
+        padding: 20px;
+        background-color: #f8f9fa;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+        h2 {
+            margin-bottom: 1rem;
+        }
+    
+        input[type="file"] {
+            margin-top: 1rem;
+        }
+    }
+    
+    .chart-section {
+        margin-top: 2rem;
+        padding: 20px;
+        background-color: #f8f9fa;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    
+        h2 {
+            margin-bottom: 1rem;
+        }
+    
+        canvas {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    }
+    
+}
